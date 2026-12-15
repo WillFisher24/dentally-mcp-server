@@ -3,6 +3,14 @@
   "version": "0.2.0",
   "description": "Read-only MCP server for Dentally, built for the 100 requests/hour limit.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WillFisher24/dentally-mcp-server.git"
+  },
+  "homepage": "https://github.com/WillFisher24/dentally-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/WillFisher24/dentally-mcp-server/issues"
+  },
   "type": "module",
   "bin": {
     "dentally-mcp": "dist/index.js"
