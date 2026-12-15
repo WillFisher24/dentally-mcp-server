@@ -9,7 +9,8 @@ and how many went on to treatment?", without being able to change anything.
 > Status: v0.2, all ten tools built, tested against a simulated Dentally, and
 > **run against a live practice account** (15 Dec 2026, read-only). Three
 > figures matched Dentally's own screens exactly. The money tools are not yet
-> verified. See [VERIFICATION.md](VERIFICATION.md). Not yet published to npm.
+> verified. See [VERIFICATION.md](VERIFICATION.md). On npm as
+> [`dentally-mcp`](https://www.npmjs.com/package/dentally-mcp).
 
 ## Why it is careful with requests
 
