@@ -1,0 +1,7 @@
+{
+  "acquisition_sources": [
+    { "id": 7, "name": "Google Ads", "active": true },
+    { "id": 8, "name": "Referral", "active": true }
+  ],
+  "meta": { "total": 2, "page": 1 }
+}

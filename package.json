@@ -1,0 +1,40 @@
+{
+  "name": "dentally-mcp",
+  "version": "0.2.0",
+  "description": "Read-only MCP server for Dentally, built for the 100 requests/hour limit.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "dentally-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node scripts/check-fixtures.mjs && tsc -p tsconfig.test.json && node --test \"build-test/test/**/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "prepublishOnly": "npm run build && npm test",
+    "check:fixtures": "node scripts/check-fixtures.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "dentally",
+    "dental",
+    "model-context-protocol"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^7.0.2"
+  }
+}

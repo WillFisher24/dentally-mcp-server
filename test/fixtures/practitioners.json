@@ -1,0 +1,8 @@
+{
+  "practitioners": [
+    { "id": 101, "active": true, "site_id": "b1a1", "gdc_number": "000001", "colour": "#aa0000", "specialisms": ["implants"], "uda_target": "9000.0", "contract": { "type": "private" }, "user": { "id": 9001, "first_name": "Alex", "last_name": "Example", "email": "REDACTED-EMAIL", "mobile_phone": "REDACTED-PHONE" } },
+    { "id": 102, "active": true, "site_id": "b1a2", "user": { "id": 9002, "first_name": "Sam", "last_name": "Sample", "email": "REDACTED-EMAIL" } },
+    { "id": 103, "active": false, "site_id": "b1a1", "user": { "id": 9003, "first_name": "Former", "last_name": "Colleague" } }
+  ],
+  "meta": { "page": 1, "per_page": 100, "total": 3, "total_pages": 1 }
+}

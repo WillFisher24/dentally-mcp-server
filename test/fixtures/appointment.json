@@ -1,0 +1,20 @@
+{
+  "id": 50001,
+  "uuid": "00000000-0000-0000-0000-000000000001",
+  "patient_id": 12345,
+  "practitioner_id": 101,
+  "practitioner_name": "Alex Example",
+  "practitioner_site_id": "b1a1",
+  "reason": "FCA",
+  "state": "Completed",
+  "start_time": "2026-11-02T09:00:00.000Z",
+  "finish_time": "2026-11-02T09:30:00.000Z",
+  "duration": 30,
+  "cancelled_at": null,
+  "did_not_attend_at": null,
+  "notes": "REDACTED-CLINICAL-NOTE",
+  "treatment": "REDACTED-TREATMENT-DESCRIPTION",
+  "metadata": { "anything": "REDACTED" },
+  "created_at": "2026-10-20T10:00:00.000Z",
+  "updated_at": "2026-11-02T09:35:00.000Z"
+}

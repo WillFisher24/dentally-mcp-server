@@ -1,0 +1,10 @@
+{
+  "appointment_reasons": [
+    { "id": 1, "reason": "Exam", "colour": "#00aa00", "deleted": false, "exam": true, "hygiene": false, "position": 2 },
+    { "id": 2, "reason": "FCA", "colour": "#0000aa", "deleted": false, "exam": false, "hygiene": false, "position": 1 },
+    { "id": 3, "reason": "Hygiene", "colour": "#aaaa00", "deleted": false, "exam": false, "hygiene": true, "position": 3 },
+    { "id": 4, "reason": "Old Consult", "colour": "#999999", "deleted": true, "exam": false, "hygiene": false, "position": 4 },
+    { "id": 5, "reason": "TCO Consultation", "deleted": false, "exam": false, "hygiene": false, "position": 5 }
+  ],
+  "meta": { "page": 1, "per_page": 100, "total": 5, "total_pages": 1 }
+}

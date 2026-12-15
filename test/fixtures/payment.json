@@ -1,0 +1,16 @@
+{
+  "id": 70001,
+  "patient_id": 12345,
+  "site_id": "b1a1",
+  "practitioner_id": 101,
+  "amount": "150.0",
+  "amount_unexplained": "0.0",
+  "dated_on": "2026-11-02",
+  "method": "card",
+  "status": "complete",
+  "deleted": false,
+  "reference": "REDACTED-FREE-TEXT",
+  "transaction_number": "REDACTED-CARD-REF",
+  "payment_plan_id": null,
+  "explanations": [ { "invoice_id": 555, "amount": "150.0", "note": "REDACTED-FREE-TEXT" } ]
+}

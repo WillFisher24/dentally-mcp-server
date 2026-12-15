@@ -1,0 +1,8 @@
+{
+  "sites": [
+    { "id": "b1a1", "name": "Example Dental Riverside", "nickname": "Riverside", "active": true, "town": "Exampleton", "address_line_1": "REDACTED-ADDRESS", "phone_number": "REDACTED-PHONE", "email_address": "REDACTED-EMAIL", "opening_hours": { "monday": "09:00-17:00" } },
+    { "id": "b1a2", "name": "Example Dental Hilltop", "nickname": "Hilltop", "active": true, "town": "Sampleford" },
+    { "id": "b1a3", "name": "Example Dental Old Branch", "nickname": "Old Branch", "active": false, "town": "Nowhere" }
+  ],
+  "meta": { "page": 1, "per_page": 100, "total": 3, "total_pages": 1 }
+}
